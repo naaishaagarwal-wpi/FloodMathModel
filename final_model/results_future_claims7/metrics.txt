@@ -1,0 +1,4 @@
+--- GAM Evaluation Metrics (Historical 1978-2024) ---
+MAE:  1683.37
+RMSE: 2929.44
+R²:   0.619

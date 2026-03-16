@@ -1,0 +1,24 @@
+Poisson_GLM:
+    RMSE: 3001.83
+    R²:   -4.245
+
+NegativeBinomial_GLM:
+    RMSE: 2643.82
+    R²:   -3.069
+
+Poisson_Ridge:
+    RMSE: 3011.05
+    R²:   -4.278
+
+Poisson_Lasso:
+    RMSE: 3087.62
+    R²:   -4.549
+
+GradientBoosted_Trees:
+    RMSE: 1767.06
+    R²:   -0.818
+
+Poisson_GAM:
+    RMSE: 17015.40
+    R²:   -167.531
+

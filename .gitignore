@@ -1,0 +1,5 @@
+*.nc
+.DS_Store
+*.pkl
+*.gz
+data/Sheet 2-NRI_Table_Counties.csv

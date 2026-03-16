@@ -1,0 +1,14 @@
+Negative Binomial GLM
+Cross-Validated RMSE: 4471.54
+Cross-Validated R²: 0.097
+
+Model Coefficients:
+Intercept       -0.728435
+R1mm_num         0.041100
+R10mm_num       -0.773648
+R20mm_num        1.905094
+R95pDAYS_num     1.590428
+R10mm_flag      -0.728435
+R20mm_flag      -0.728435
+R20_R95_inter   -0.092115
+dtype: float64

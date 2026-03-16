@@ -1,0 +1,4 @@
+--- GAM Evaluation Metrics ---
+MAE: 1409.88
+RMSE: 2677.06
+R²: 0.682
